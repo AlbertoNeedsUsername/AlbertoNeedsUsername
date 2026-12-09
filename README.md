@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Alberto 👋
 
-<!--
-**AlbertoNeedsUsername/AlbertoNeedsUsername** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science and Computational Linguistics graduate from LMU Munich, and I just finished the Data Science & AI bootcamp at Le Wagon in Tokyo. I enjoy turning messy data into something useful, especially with machine learning and deep learning.
 
-Here are some ideas to get you started:
+### 🔬 Recent project
+**[EGG HUNT](https://github.com/carrocameron/egg_hunt)**: deep-learning detection and classification of intestinal parasite eggs in microscope images (11 species), with a FastAPI + Streamlit web demo. I built the preprocessing pipeline and designed and trained the species classification model.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I work with
+- **Languages:** Python, SQL, Java
+- **ML & AI:** pandas, NumPy, scikit-learn, TensorFlow/Keras, NLP, LLMs & RAG (LangChain)
+- **Tools:** Git, Docker, Google Cloud, FastAPI, Streamlit, Jupyter
+
+### 🌍 A bit more about me
+Before Le Wagon I worked on corporate venture strategy at AmaliTech in Accra, Ghana, and did marine conservation work in Thailand. Outside of code you'll find me scuba diving, skiing or climbing.
+
+📫 Reach me at albertosticher@gmail.com
